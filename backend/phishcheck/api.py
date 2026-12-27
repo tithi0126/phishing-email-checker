@@ -30,6 +30,9 @@ def create_app(db_path="phishcheck.db", recorded_dns=None) -> FastAPI:
         origin = request.headers.get("origin")
         if request.method not in ("GET", "HEAD") and origin and urlsplit(origin).hostname not in LOCAL:
             return JSONResponse({"detail": "cross-origin request refused"}, status_code=403)
+        length = request.headers.get("content-length", "")
+        if length.isdigit() and int(length) > MAX_BYTES + 65_536:  # refuse before reading it
+            return JSONResponse({"detail": "request too large"}, status_code=413)
         response = await call_next(request)
         response.headers["Content-Security-Policy"] = "default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-ancestors 'none'"
         response.headers["X-Content-Type-Options"] = "nosniff"

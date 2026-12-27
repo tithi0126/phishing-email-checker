@@ -25,6 +25,8 @@ def edit_distance(a, b):
 
 def looks_like(candidate, real):
     """True when two different registrable domains are easy to mistake for each other."""
+    if max(len(candidate), len(real)) > 253:  # longer than any real domain
+        return False
     a, b = registrable(candidate), registrable(real)
     if a == b:
         return False

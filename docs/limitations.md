@@ -10,3 +10,5 @@
 - ARC results are not read, so forwarded mail that only ARC could vouch for may fail.
 - The score is a hand-set heuristic, tested only on made-up messages.
 - No login: run it only on your own computer.
+- Only the first 500 headers, 2,000 characters of each header and 200,000 characters of body text are read, so that
+  crafted input cannot stall the checker. A link beyond that is not checked; the result says so for text and headers.

@@ -1,9 +1,9 @@
 # Setup
 
-Needs Python 3.12 and Node.js.
+Needs Python 3.14 (tested on 3.14.3) and Node.js. Older releases such as 3.12.7 have a slow HTML parser that lets one crafted email freeze the checker.
 
 ```bash
-python3 -m venv .venv
+python3.14 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 cd frontend && npm install && npm run build && cd ..
 .venv/bin/python -m pytest

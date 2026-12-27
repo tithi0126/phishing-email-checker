@@ -1,6 +1,6 @@
 # Results
 
-2026-12-27. 36 automated tests pass. The detection figures come from 40 made-up messages with recorded
+2026-12-27. 48 automated tests pass. The detection figures come from 40 made-up messages with recorded
 DNS answers, written by the same author as the rules. They say nothing about accuracy on real mail.
 Full table: [`reports/evaluation.md`](../reports/evaluation.md).
 

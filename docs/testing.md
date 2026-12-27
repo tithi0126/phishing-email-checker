@@ -27,3 +27,13 @@ Synthetic messages using reserved domains (`example.com`, `.test`) and documenta
 Confusion matrix, precision and recall at the "medium or higher" and "high" cut-offs, per-indicator hits, and a written list of misses and false alarms.
 
 The same author writes the rules and the synthetic messages, so results are optimistic. The report says so. Real redacted messages, if added, are reported separately.
+
+## Quality and security checks (2026-12-27)
+
+- Hostile messages: six inputs ran for more than 20 s and seven returned a server error. Fixed by limiting field
+  lengths, replacing invalid characters and requiring a Python release with a fixed HTML parser. Tests in
+  `tests/test_hostile.py`. The evaluation figures did not change.
+- Dependencies: `npm audit` found nothing; Python packages checked against OSV. Only the installer `pip` 24.2 has advisories:
+  run `.venv/bin/pip install -U pip` after creating the environment.
+- Secrets: `gitleaks` 8.30.1 over the whole history found none.
+- Layout: the dashboard was checked at 375 px: no sideways scroll, no console errors.

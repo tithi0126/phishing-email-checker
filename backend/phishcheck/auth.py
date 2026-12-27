@@ -148,6 +148,8 @@ def check_spf(email, resolver, trusted_server=""):
         original, spf.DNSLookup = spf.DNSLookup, lookup
         try:
             result, explanation = spf.check2(i=ip, s=sender, h=helo)
+        except Exception as error:  # hostile sender or record
+            result, explanation = "permerror", type(error).__name__
         finally:
             spf.DNSLookup = original
     source = "error" if result in ("temperror", "permerror") else "simulated" if resolver.simulated else "recomputed"
