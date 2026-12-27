@@ -1,6 +1,6 @@
 # Architecture
 
-> Design document. Nothing described here is implemented yet.
+> Describes the implemented system.
 
 ```mermaid
 flowchart LR
@@ -44,34 +44,37 @@ Standards: SPF RFC 7208, DKIM RFC 6376, DMARC RFC 9989 (May 2026, which replaced
 | HDR-01 | Display name contains an address or domain different from the real sender |
 | HDR-02 | Reply-To domain differs from From domain |
 | HDR-03 | Return-Path domain differs from From domain (low weight: common with mailing services) |
+| HDR-04 | More than one From address |
 | AUTH-01 to 03 | DMARC, SPF or DKIM failure |
 | URL-01 | Link text shows one domain, the link goes to another |
 | URL-02 | IP address as host, or user-info (`@`) in the URL |
 | URL-03 | Punycode or mixed-script domain |
-| URL-04 | Lookalike of the sender's domain (edit distance) |
+| URL-04 | Lookalike of the sender's or recipient's domain (swapped characters, one typo, added word with a hyphen, or another ending) |
 | URL-05 | Known URL shortener (destination deliberately not resolved) |
 | ATT-01 | Executable, script, macro-enabled or HTML attachment |
 | ATT-02 | Double extension, or declared type not matching the file's leading bytes |
 
 ## Explainable score
 
-Each finding holds: `id`, `title`, `why_it_matters`, `evidence` (header or excerpt), `impact`, `action`, `points`, `source_label`.
+Each finding holds `id`, `title`, `why`, `impact`, `action`, `points` and `evidence`. There is one finding per rule, listing all its evidence, so many similar links cannot inflate the score. Authentication evidence includes the source label.
 
-The score is the sum of points, capped at 100, with a cap per category so many similar links cannot dominate. Bands: low 0-24, medium 25-49, high 50-100. Weights live in one config file. The score is a heuristic ranking, not a probability, and "low" does not mean safe.
+The score is the sum of points, capped at 100. Bands: low 0-24, medium 25-49, high 50-100. Weights and band limits are in `config/scoring.toml`. The score ranks mail; it is not a probability, and "low" does not mean safe.
+
+A DMARC pass excuses SPF and DKIM failures, because forwarders and mailing lists cause them.
 
 ## Database
 
 ```sql
-analyses(id, created_at, sha256, subject, from_address, score, band, result_json, ruleset_version)
-findings(id, analysis_id, rule_id, points, evidence_json)
+analyses(id, created_at, sha256, subject, from_address, score, band, result_json)
 ```
 
-Raw email is not stored unless the user chooses to, because it contains personal data.
+The raw email is never stored. The stored result does contain the subject, addresses and evidence lines, so the database is local and ignored by Git.
 
 ## API
 
 | Method and path | Purpose |
 |---|---|
+| `GET /api/config` | whether DNS answers are recorded test data |
 | `POST /api/analyses` | pasted text or file upload; returns the full result |
 | `GET /api/analyses`, `GET /api/analyses/{id}` | history and detail |
 | `GET /api/analyses/{id}/report` | Markdown report |

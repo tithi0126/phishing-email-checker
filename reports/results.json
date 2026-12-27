@@ -1,0 +1,522 @@
+[
+ {
+  "split": "dev",
+  "messages": 22,
+  "cutoffs": {
+   "medium or higher": {
+    "TP": 12,
+    "FP": 2,
+    "FN": 1,
+    "TN": 7,
+    "precision": 0.857,
+    "recall": 0.923
+   },
+   "high": {
+    "TP": 4,
+    "FP": 1,
+    "FN": 9,
+    "TN": 8,
+    "precision": 0.8,
+    "recall": 0.308
+   }
+  },
+  "rows": [
+   {
+    "file": "dev/legit-plain.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   },
+   {
+    "file": "dev/legit-newsletter.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   },
+   {
+    "file": "dev/legit-invoice-pdf.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   },
+   {
+    "file": "dev/legit-no-auth-records.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   },
+   {
+    "file": "dev/legit-ticket-reply-to.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 15,
+    "band": "low",
+    "indicators": [
+     "HDR-02"
+    ],
+    "expected": [
+     "HDR-02"
+    ]
+   },
+   {
+    "file": "dev/legit-mailing-service.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 5,
+    "band": "low",
+    "indicators": [
+     "HDR-03"
+    ],
+    "expected": [
+     "HDR-03"
+    ]
+   },
+   {
+    "file": "dev/legit-forwarded.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   },
+   {
+    "file": "dev/legit-mailing-list.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 50,
+    "band": "high",
+    "indicators": [
+     "AUTH-01",
+     "AUTH-03",
+     "HDR-03"
+    ],
+    "expected": [
+     "AUTH-01",
+     "AUTH-03",
+     "HDR-03"
+    ]
+   },
+   {
+    "file": "dev/legit-html-report.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "ATT-01"
+    ],
+    "expected": [
+     "ATT-01"
+    ]
+   },
+   {
+    "file": "dev/phish-display-name.eml",
+    "label": "phishing",
+    "group": "sender mismatch",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "HDR-01"
+    ],
+    "expected": [
+     "HDR-01"
+    ]
+   },
+   {
+    "file": "dev/phish-spoofed-bank.eml",
+    "label": "phishing",
+    "group": "authentication failure",
+    "score": 50,
+    "band": "high",
+    "indicators": [
+     "AUTH-01",
+     "AUTH-02"
+    ],
+    "expected": [
+     "AUTH-01",
+     "AUTH-02"
+    ]
+   },
+   {
+    "file": "dev/phish-reply-to-spoofed.eml",
+    "label": "phishing",
+    "group": "reply-to mismatch",
+    "score": 65,
+    "band": "high",
+    "indicators": [
+     "AUTH-01",
+     "AUTH-02",
+     "HDR-02"
+    ],
+    "expected": [
+     "AUTH-01",
+     "AUTH-02",
+     "HDR-02"
+    ]
+   },
+   {
+    "file": "dev/phish-link-mismatch.eml",
+    "label": "phishing",
+    "group": "link mismatch",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "URL-01"
+    ],
+    "expected": [
+     "URL-01"
+    ]
+   },
+   {
+    "file": "dev/phish-ip-link.eml",
+    "label": "phishing",
+    "group": "suspicious URL",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "URL-02"
+    ],
+    "expected": [
+     "URL-02"
+    ]
+   },
+   {
+    "file": "dev/phish-userinfo-link.eml",
+    "label": "phishing",
+    "group": "suspicious URL",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "URL-02"
+    ],
+    "expected": [
+     "URL-02"
+    ]
+   },
+   {
+    "file": "dev/phish-punycode.eml",
+    "label": "phishing",
+    "group": "suspicious URL",
+    "score": 25,
+    "band": "medium",
+    "indicators": [
+     "URL-03"
+    ],
+    "expected": [
+     "URL-03"
+    ]
+   },
+   {
+    "file": "dev/phish-lookalike-sender.eml",
+    "label": "phishing",
+    "group": "lookalike domain",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "URL-04"
+    ],
+    "expected": [
+     "URL-04"
+    ]
+   },
+   {
+    "file": "dev/phish-shortener-display.eml",
+    "label": "phishing",
+    "group": "multiple indicators",
+    "score": 40,
+    "band": "medium",
+    "indicators": [
+     "HDR-01",
+     "URL-05"
+    ],
+    "expected": [
+     "HDR-01",
+     "URL-05"
+    ]
+   },
+   {
+    "file": "dev/phish-macro.eml",
+    "label": "phishing",
+    "group": "attachment",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "ATT-01"
+    ],
+    "expected": [
+     "ATT-01"
+    ]
+   },
+   {
+    "file": "dev/phish-double-extension.eml",
+    "label": "phishing",
+    "group": "attachment",
+    "score": 65,
+    "band": "high",
+    "indicators": [
+     "ATT-01",
+     "ATT-02"
+    ],
+    "expected": [
+     "ATT-01",
+     "ATT-02"
+    ]
+   },
+   {
+    "file": "dev/phish-combined.eml",
+    "label": "phishing",
+    "group": "multiple indicators",
+    "score": 100,
+    "band": "high",
+    "indicators": [
+     "AUTH-01",
+     "AUTH-02",
+     "HDR-01",
+     "HDR-02",
+     "URL-01",
+     "URL-02"
+    ],
+    "expected": [
+     "AUTH-01",
+     "AUTH-02",
+     "HDR-01",
+     "HDR-02",
+     "URL-01",
+     "URL-02"
+    ]
+   },
+   {
+    "file": "dev/hard-plain-fraud.eml",
+    "label": "phishing",
+    "group": "hard case",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": []
+   }
+  ]
+ },
+ {
+  "split": "heldout",
+  "messages": 18,
+  "cutoffs": {
+   "medium or higher": {
+    "TP": 5,
+    "FP": 3,
+    "FN": 5,
+    "TN": 5,
+    "precision": 0.625,
+    "recall": 0.5
+   },
+   "high": {
+    "TP": 2,
+    "FP": 0,
+    "FN": 8,
+    "TN": 8,
+    "precision": 1.0,
+    "recall": 0.2
+   }
+  },
+  "rows": [
+   {
+    "file": "heldout/h-legit-colleague.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-bank-statement.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-two-pdfs.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-click-tracking.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "URL-01"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-short-link.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 10,
+    "band": "low",
+    "indicators": [
+     "URL-05"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-intranet-ip.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "URL-02"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-recruiter.eml",
+    "label": "legitimate",
+    "group": "false-positive check",
+    "score": 15,
+    "band": "low",
+    "indicators": [
+     "HDR-02"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-legit-subdomain.eml",
+    "label": "legitimate",
+    "group": "normal",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "AUTH-01"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-spoof-shop.eml",
+    "label": "phishing",
+    "group": "authentication failure",
+    "score": 50,
+    "band": "high",
+    "indicators": [
+     "AUTH-01",
+     "AUTH-02"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-plain-link.eml",
+    "label": "phishing",
+    "group": "suspicious URL",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-added-word.eml",
+    "label": "phishing",
+    "group": "lookalike domain",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-recipient-lookalike.eml",
+    "label": "phishing",
+    "group": "lookalike domain",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "URL-04"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-mismatch-svg.eml",
+    "label": "phishing",
+    "group": "attachment",
+    "score": 35,
+    "band": "medium",
+    "indicators": [
+     "ATT-01"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-zip.eml",
+    "label": "phishing",
+    "group": "attachment",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-disguised.eml",
+    "label": "phishing",
+    "group": "attachment",
+    "score": 30,
+    "band": "medium",
+    "indicators": [
+     "ATT-02"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-reply-only.eml",
+    "label": "phishing",
+    "group": "reply-to mismatch",
+    "score": 15,
+    "band": "low",
+    "indicators": [
+     "HDR-02"
+    ],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-hosted-form.eml",
+    "label": "phishing",
+    "group": "hard case",
+    "score": 0,
+    "band": "low",
+    "indicators": [],
+    "expected": null
+   },
+   {
+    "file": "heldout/h-phish-display-link.eml",
+    "label": "phishing",
+    "group": "multiple indicators",
+    "score": 60,
+    "band": "high",
+    "indicators": [
+     "HDR-01",
+     "URL-02"
+    ],
+    "expected": null
+   }
+  ]
+ }
+]

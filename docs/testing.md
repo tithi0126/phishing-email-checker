@@ -1,6 +1,6 @@
 # Test method
 
-> Plan only. No tests have been run.
+> Method. Observed results: [results.md](results.md).
 
 ## Unit and API tests (Pytest)
 
@@ -20,7 +20,7 @@ Synthetic messages using reserved domains (`example.com`, `.test`) and documenta
 | Phishing | display-name spoof, Reply-To switch, authentication failures, link mismatch, lookalike domain, risky attachment, several combined |
 | Hard cases | convincing text with no technical indicator (expected miss) |
 
-Target size: about 40 messages, split into a development set used to tune weights and a held-out set scored once.
+40 messages, built by `scripts/build_samples.py`: 22 for development and 18 held out. The rules and weights were committed before the held-out set was scored.
 
 ## Reporting
 

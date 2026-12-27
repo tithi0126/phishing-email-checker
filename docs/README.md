@@ -1,8 +1,8 @@
 # Explainable Phishing Email Checker: documentation
 
-Written now: `architecture.md` and `testing.md` (design and test plan). Others are added as the work is done:
-
-- `architecture.md` - components, data flow and diagrams
-- `setup.md` - reproducible installation
-- `testing.md` - method, test cases and measured results
-- `limitations.md` - known gaps and trade-offs
+- [architecture.md](architecture.md): components, labels, rules and security
+- [setup.md](setup.md): installation and use
+- [how-it-works.md](how-it-works.md): the code and the email standards
+- [testing.md](testing.md): method
+- [results.md](results.md): measured results, misses and false alarms
+- [limitations.md](limitations.md): known gaps

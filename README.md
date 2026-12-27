@@ -2,44 +2,33 @@
 
 Analyses raw emails and explains potential phishing indicators with traceable evidence.
 
-> **Status:** initial structure only. Nothing below is implemented or tested yet.
+> **Status:** working. On 18 held-out made-up messages it flagged 5 of 10 phishing messages with 3 false
+> alarms ([results and failure cases](docs/results.md)). Not measured on real mail.
 
-## Planned features
+## Features
 
-- Paste raw email or upload .eml
-- SPF, DKIM and DMARC analysis that separates independently verified results from upstream-reported ones
-- Sender, Reply-To, URL, link-mismatch and attachment indicators
-- Explainable risk score, history and reports
+- Paste a message or upload an `.eml` file
+- SPF, DKIM and DMARC, each labelled verified, recomputed, reported, missing, error or simulated
+- Header, link, lookalike-domain and attachment indicators, each with evidence and advice
+- Score, history and Markdown report
 
-## Planned technology
+![One analysis](docs/screenshots/analysis.png)
 
-Python, FastAPI, SQLite, email and DNS libraries, React, TypeScript
+## Technology
 
-## Directory structure
+Python, FastAPI, SQLite, dkimpy, pyspf, dnspython, React, TypeScript, Tailwind CSS
 
-```text
-frontend/
-backend/
-tests/
-test-cases/
-sample-emails/
-sample-data/
-reports/
-evidence/
-docs/
-```
+## Setup
 
-## Setup and usage
-
-Added when there is working code to run.
+See [docs/setup.md](docs/setup.md). How the code works: [docs/how-it-works.md](docs/how-it-works.md).
 
 ## Security considerations
 
-Suspicious URLs are never visited and attachments are never executed. Sample emails are synthetic.
+Links are never visited and attachments never run. The tool listens on 127.0.0.1 only. Sample emails are synthetic.
 
 ## Known limitations
 
-No application code exists yet.
+See [docs/limitations.md](docs/limitations.md).
 
 ## Licence
 
