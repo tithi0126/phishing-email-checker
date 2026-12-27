@@ -1,0 +1,50 @@
+# Private working documents - never publish
+PRIVATE/
+private/
+master_prompt.md
+MASTER_PROMPT.md
+pending_inputs.md
+status.md
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*secret*.json
+
+# Local data and captures
+*.db
+*.sqlite
+*.sqlite3
+*.pcap
+*.pcapng
+evidence/raw/
+reports/private/
+
+# Dependencies, builds, caches, editor and OS files
+node_modules/
+dist/
+build/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tsbuildinfo
+*.log
+.claude/
+.vscode/
+.idea/
+.DS_Store
+
+# Real mail must never be committed. Only synthetic samples are published.
+sample-emails/private/
+sample-emails/real/
