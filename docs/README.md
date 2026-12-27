@@ -1,6 +1,6 @@
 # Explainable Phishing Email Checker: documentation
 
-Planned documents, written as the work is done:
+Written now: `architecture.md` and `testing.md` (design and test plan). Others are added as the work is done:
 
 - `architecture.md` - components, data flow and diagrams
 - `setup.md` - reproducible installation
