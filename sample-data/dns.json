@@ -1,0 +1,116 @@
+{
+ "acme.test TXT": [
+  "v=spf1 ip4:192.0.2.10 -all"
+ ],
+ "acme.test A": [
+  "192.0.2.10"
+ ],
+ "_dmarc.acme.test TXT": [
+  "v=DMARC1; p=reject"
+ ],
+ "s1._domainkey.acme.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "bank.test TXT": [
+  "v=spf1 ip4:192.0.2.20 -all"
+ ],
+ "bank.test A": [
+  "192.0.2.20"
+ ],
+ "_dmarc.bank.test TXT": [
+  "v=DMARC1; p=reject"
+ ],
+ "s1._domainkey.bank.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "shop.test TXT": [
+  "v=spf1 ip4:192.0.2.30 -all"
+ ],
+ "shop.test A": [
+  "192.0.2.30"
+ ],
+ "_dmarc.shop.test TXT": [
+  "v=DMARC1; p=quarantine"
+ ],
+ "s1._domainkey.shop.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "helpdesk.test TXT": [
+  "v=spf1 ip4:192.0.2.40 -all"
+ ],
+ "helpdesk.test A": [
+  "192.0.2.40"
+ ],
+ "_dmarc.helpdesk.test TXT": [
+  "v=DMARC1; p=none"
+ ],
+ "s1._domainkey.helpdesk.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "mailer.test TXT": [
+  "v=spf1 ip4:192.0.2.50 -all"
+ ],
+ "mailer.test A": [
+  "192.0.2.50"
+ ],
+ "lists.test TXT": [
+  "v=spf1 ip4:192.0.2.60 -all"
+ ],
+ "lists.test A": [
+  "192.0.2.60"
+ ],
+ "s1._domainkey.lists.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "author.test TXT": [
+  "v=spf1 ip4:192.0.2.70 -all"
+ ],
+ "author.test A": [
+  "192.0.2.70"
+ ],
+ "_dmarc.author.test TXT": [
+  "v=DMARC1; p=none"
+ ],
+ "smallbiz.test TXT": [
+  "v=spf1 ip4:192.0.2.80 -all"
+ ],
+ "smallbiz.test A": [
+  "192.0.2.80"
+ ],
+ "evil.test TXT": [
+  "v=spf1 ip4:203.0.113.9 -all"
+ ],
+ "evil.test A": [
+  "203.0.113.9"
+ ],
+ "_dmarc.evil.test TXT": [
+  "v=DMARC1; p=none"
+ ],
+ "s1._domainkey.evil.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "kite1abs.test TXT": [
+  "v=spf1 ip4:203.0.113.10 -all"
+ ],
+ "kite1abs.test A": [
+  "203.0.113.10"
+ ],
+ "_dmarc.kite1abs.test TXT": [
+  "v=DMARC1; p=none"
+ ],
+ "s1._domainkey.kite1abs.test TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ],
+ "kitelabs.example TXT": [
+  "v=spf1 ip4:203.0.113.11 -all"
+ ],
+ "kitelabs.example A": [
+  "203.0.113.11"
+ ],
+ "_dmarc.kitelabs.example TXT": [
+  "v=DMARC1; p=reject"
+ ],
+ "s1._domainkey.kitelabs.example TXT": [
+  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAygntxXEaoNZF1cgXYjxx3ZvGI+Pp7C4/ifvb27aiB9CuWXxV1V3USGslb8y9gydEH8tR3GI5W3IqwHaH0mFRVR5liEBWzL7Uctuj6Hbya9ldvXwXPIFEyjRpeDhk53uWbsd2t9xAvhW2dfvh0hWgC24E4uADbCXLfKesUlljIZR2ofjqvhwwxSssQVGp6w9xdyQl1CLZnBqdtLQJK5e5X/wkYkHSBuM5NuVG01f00G7f0N1UQyUP3epw0uv2FVfytmOU/yy3321iNFFQP57rV/Hz9kBovSHwLrweqqNYWYawP6i116aDSVLq0L4c5ltWRsrECfbNSvBAZxjJXT8YYQIDAQAB"
+ ]
+}

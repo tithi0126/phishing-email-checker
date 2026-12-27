@@ -1,0 +1,21 @@
+Return-Path: <cfo@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=evil.test;
+ i=@evil.test; q=dns/txt; s=s1; t=1798371503; h=from : to : subject :
+ date; bh=SVlt2hZhPIHQHXJliAF7QcicXCEMBaxjwfPxcxIytoE=;
+ b=QIssWecmon/hCg+AdXTK/wFlRHHOpqnbSldd8WNlh+QOiGnARZJlSCNOtidafT3sAQHY0
+ fqvJiBu7PTsnlrhJkU0K2xOtadZ193C/cWh0KVVNOfboV4ktHqU/AHFEPFzZpsyrG7gnA5I
+ MfIr5Sy4Lhx9Ez5HLSov6GsIhkeFPHa0aZfIoaQXgfx5O0Ktx9YiKYpvVmFM8ZxiyETcftk
+ wF/7CjxMwfJJTm7AVJOgFNmvuDE5ji48YMX2h5iwNCrJwW11R9ozMxARGZuqFYRT7mpDvfO
+ U81TakpcNrYeeNgn7sNRp3UUT+FrG2kkekwbJdrC/SKiQy21kXmgr9jFQegA==
+From: "CFO" <cfo@evil.test>
+To: priya@kitelabs.test
+Subject: Payment today
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <1392378865@evil.test>
+Reply-To: cfo@evil2.test
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see below.

@@ -1,0 +1,12 @@
+Return-Path: <billing@bankpayments.test>
+Received: from mta.bankpayments.test (mta.bankpayments.test [198.51.100.99]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+From: billing@bankpayments.test
+To: priya@kitelabs.test
+Subject: Invoice overdue
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <1708390126@bankpayments.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Pay at https://bankpayments.test/pay

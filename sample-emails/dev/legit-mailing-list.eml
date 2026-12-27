@@ -1,0 +1,20 @@
+Return-Path: <list@lists.test>
+Received: from mta.lists.test (mta.lists.test [192.0.2.60]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=lists.test;
+ i=@lists.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=SVlt2hZhPIHQHXJliAF7QcicXCEMBaxjwfPxcxIytoE=;
+ b=NN1nPBF27k+25lhv4YrQV2PnlUY/Jax33Gg8TOO/wPsXmaI/fQqKIts2McHYz9CcxmuSh
+ cu091NjKub4jGhVoAf/AVY9mV17UPAZqmxVeZovqoA/FM65EJ8w7Bl/7soLPmv+Ib09Io0u
+ K7ECufor3CPPMf2Fh3TqRcKUPG1RD1fQVbzOxjM7L+vOUjVFYDZklovLCHsDtZfBZYT9+pK
+ R8bYQ3uCZnavtjjRRJ4yzTUS106gCTLNa//xw5/atU3IGbZ64wGif2OjvIBAznbiY8etiah
+ auTQ1Tk3NI0nHjO4DUmr9Is+PGFQq6LkN8s4iFynLdOwQLrPLqKkn2MkBsBA==
+From: dev@author.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <8414940965@author.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see below. [list footer added]

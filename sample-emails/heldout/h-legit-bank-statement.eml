@@ -1,0 +1,33 @@
+Return-Path: <statements@bank.test>
+Received: from mta.bank.test (mta.bank.test [192.0.2.20]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=bank.test;
+ i=@bank.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=RYMZOVEDsjMYy4ZH+URx6WBvpIgmfXfnG7snKIB40Ro=;
+ b=UMMEj5EK+V+kgvQ38kBqGBMX6LAlSa8XoRELK3HDfa4a4Q3RM8YWqpH6wL/6kNVYckEJm
+ CfbpF7vs3IGOaXPsWpXNzajYkt8fyNij5AymaRIrcPbWfLREBiLd10X6rjNHR00AhqCLWMP
+ Eh+fI2sFJzs+XzSVIm9Yr8W4KbopGTmZMmcHog4d79YBdxdrcMZxxFrgOhXIgR0FrTyAtyP
+ IyDMSohrbA7u31U9PQ06vppD2uEv6nILTuFF48LXpIextc0R7XRM6+uVmKpdMGgVPcgIVxc
+ i3V6WuCW8h2gdYa2sE4NsFLyI/jN/FXsRL5dSksr+8yTZAuUy8JzM5pL+Y5Q==
+From: statements@bank.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <7654051967@bank.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4899226285088652720=="
+
+--===============4899226285088652720==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============4899226285088652720==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<p>Hello,</p><p><a href="https://www.bank.test/statements">bank.test</a></p>
+
+--===============4899226285088652720==--

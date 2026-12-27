@@ -1,0 +1,20 @@
+Return-Path: <it-desk@kitelabs.example>
+Received: from mta.kitelabs.example (mta.kitelabs.example [203.0.113.11]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=kitelabs.example;
+ i=@kitelabs.example; q=dns/txt; s=s1; t=1798371503; h=from : to :
+ subject : date; bh=WrZfEgZ7xHLDW/uOAcrUl9u0vzG/Fy5Os8VioUVm9qY=;
+ b=F6DZ67U8o2OGSJWV9ZUz/07AfMcTf4uayntR8n2l4S7cU22SSeQ1VLEH9oqA5kQOwAJaA
+ xouq65dkxrLnCewImIH6TxeK91luY/+V+wAxHhB7Ir8LCnnmhxooxXxZekIKuSms2v3F5tE
+ xOHb/25PiQIRwee5ArAuHcc5/B+GI0h8lUI2/iW9jgAOOqn/XF+cdP6OdWHBu3ZxMiVVjxC
+ NBpmfrTD/53g0Ru2E/QQrMYhgaYqAMB2nBgUAFz+kHACABHvPe4Kat67J6qpQTbC5NVaHq9
+ jZO9L0+IVhCeT4n3Mo1I0vu0Rdei8NmExit4J5Nf0F4+vFJxe7d4r67bmpCw==
+From: it-desk@kitelabs.example
+To: priya@kitelabs.test
+Subject: Mailbox full
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <8806729880@kitelabs.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Upgrade: https://kitelabs.example/upgrade

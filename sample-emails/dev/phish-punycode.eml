@@ -1,0 +1,20 @@
+Return-Path: <it@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=evil.test;
+ i=@evil.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=169sWmoL1EokCfUReROae6gSK5PTmhIzizcwpGnfzjQ=;
+ b=AesbK6G+veMXu1FQf/nD4wKOJuZMKJLTrFAK5sVqcyRVVMb59WdjrhPoTNg/My3v8McnU
+ GTc3Wj5r8ZU8qoohdsPJJ2ZsoBXuFAS1KLJEGyiKFH6VkXHF8tY3p5BbiPo1yApkRUdh5Hf
+ DBAQwYUvd/Y/LTAYrrEZv4NQ+N87mdfuwJmZ7eH280mZCfEmHikRZMhPvbCPx3pguiKqLum
+ mL0e3MOekAhdtYqjJoZuPFuTbKp5uzonwWBS+FCotbUm+yfnooyoHxv53LPgCSeFPvqCcAc
+ 9sqNdN+NyDPhs2mnr0EweiQdQrDRHSRn+UlaJxBGMT7T3IfTmwQDFjCmtGUg==
+From: it@evil.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <9224158466@evil.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+See https://xn--exmple-cua.test/doc

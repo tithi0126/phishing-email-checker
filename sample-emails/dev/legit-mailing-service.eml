@@ -1,0 +1,20 @@
+Return-Path: <bounce@mailer.test>
+Received: from mta.mailer.test (mta.mailer.test [192.0.2.50]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=acme.test;
+ i=@acme.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=SVlt2hZhPIHQHXJliAF7QcicXCEMBaxjwfPxcxIytoE=;
+ b=VqgwmT1K7CPiNXcukt24qpNAyr1BvERZxQy/JP+JYXTZOuvEJWwuUxgtKB23IfVqE5jqm
+ 6UiUKV8q82xasEbK3LBEvcWeMzRrHxvYeeIMCUGLoACBBawA2cgxfyPEqGATBrtOOp2eHfh
+ KM8zGMPSIddck1mpGjzQXzsiqe5wFrP/ui7t03B8rb5RaHMrg2xCYN4RZWp4+gfsnnIhRhL
+ WUxfz6le32EB0ZwDjXZIBePk5eL0sf5hJUkOFIUt1fx7qgwAiid24QDsGkaiRRjDvCkNPkP
+ mfFNPgrEDjOatFW4tMkSnZsYi61IZC44wzeAlPGM/adF+ChhmpRPo/bIz/Ng==
+From: hr@acme.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <2689418246@acme.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see below.

@@ -1,0 +1,33 @@
+Return-Path: <billing@acme.test>
+Received: from mta.acme.test (mta.acme.test [192.0.2.10]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=acme.test;
+ i=@acme.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=t4xw3L7sQfHFDNWdUgvdYAfaOCKd4g/Uccmsek8UVPs=;
+ b=WYQvFWhWWPick7Qx02L61015chs4uHqdJ0iqyzWNdHj8XdejXlzhi/XqP07hjp565ItgH
+ BnhNht+F66TGQxE0nbfuCcq5Bm25NB5LDjTfL2aNW0PbCtD8BNtLM8EFG1UhgQ8+j6b3Vq6
+ zk/nTWa0naHKBzVeNKOiiYaCB9Xmdo/q8bTi2VgrQ0mkrJCzSRL/PFK/+aG1+qH32eVmkMC
+ VL8cDFTb/QtpSt8LvhEOkv3TsrzP2aYbX/cJ9/Px5T4Cl2Gf6N7aMApdDAS6+mHW+lMMilE
+ 0tWmVJJPJM8rLjrIS/7DCIQ1kdPD0/db0lvYvxfWLJDZpBpEsecD3FTCvm1g==
+From: billing@acme.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <2660715975@acme.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0476101794674376392=="
+
+--===============0476101794674376392==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============0476101794674376392==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjcKc3ludGhldGljCg==
+
+--===============0476101794674376392==--

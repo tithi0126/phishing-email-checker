@@ -1,0 +1,20 @@
+Return-Path: <ravi@acme.test>
+Received: from mta.acme.test (mta.acme.test [192.0.2.10]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=acme.test;
+ i=@acme.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=SVlt2hZhPIHQHXJliAF7QcicXCEMBaxjwfPxcxIytoE=;
+ b=cUnU2kgWWGcBcsAO+eMik7DQa0H7l2E8Jv4EXPHD+Q+Mf3JXl5LUTBrrJufrIaIxaSnVk
+ /tG7hpekIa/1GDMx9G69q+fU/FJrJhJsUZ9PbaPSOZ3yeqnldmvgmoYa0m1ICqXGOkatOli
+ CbxboWpRkdKRgvScVc+E5M/zdWu51wPmLX9g74Q25FQ3wMJMbmQLyuKw97Zt84cKT3CUsg9
+ Un9F0aTZzqhHU0euRGUk6nwUWA7DKa/7pNhFd8OKGdq+9OVN4aR+bAodK6cphWdzP4672vM
+ Lww9rtwFX13ClRkiz/UjkannvVgOt333JKiv1+uasP3G76+vgyA75pfcAr8w==
+From: ravi@acme.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <9515234958@acme.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see below.

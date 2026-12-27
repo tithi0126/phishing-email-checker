@@ -1,0 +1,21 @@
+# Points per indicator. The score is their sum, capped at 100. It ranks mail; it is not a probability.
+[bands]
+medium = 25
+high = 50
+
+[points]
+"HDR-01" = 30
+"HDR-02" = 15
+"HDR-03" = 5
+"HDR-04" = 30
+"AUTH-01" = 35
+"AUTH-02" = 15
+"AUTH-02-soft" = 8
+"AUTH-03" = 10
+"URL-01" = 30
+"URL-02" = 30
+"URL-03" = 25
+"URL-04" = 35
+"URL-05" = 10
+"ATT-01" = 35
+"ATT-02" = 30

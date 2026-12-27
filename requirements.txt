@@ -1,0 +1,8 @@
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+dnspython==2.9.2
+dkimpy==1.1.8
+pyspf==2.0.14
+pytest==9.2.0
+httpx2==2.18.2

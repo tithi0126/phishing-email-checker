@@ -1,0 +1,231 @@
+{
+ "trusted_server": "",
+ "messages": {
+  "dev/legit-plain.eml": {
+   "label": "legitimate",
+   "group": "normal",
+   "expected": []
+  },
+  "dev/legit-newsletter.eml": {
+   "label": "legitimate",
+   "group": "normal",
+   "expected": []
+  },
+  "dev/legit-invoice-pdf.eml": {
+   "label": "legitimate",
+   "group": "normal",
+   "expected": []
+  },
+  "dev/legit-no-auth-records.eml": {
+   "label": "legitimate",
+   "group": "normal",
+   "expected": []
+  },
+  "dev/legit-ticket-reply-to.eml": {
+   "label": "legitimate",
+   "group": "false-positive check",
+   "expected": [
+    "HDR-02"
+   ]
+  },
+  "dev/legit-mailing-service.eml": {
+   "label": "legitimate",
+   "group": "false-positive check",
+   "expected": [
+    "HDR-03"
+   ]
+  },
+  "dev/legit-forwarded.eml": {
+   "label": "legitimate",
+   "group": "false-positive check",
+   "expected": []
+  },
+  "dev/legit-mailing-list.eml": {
+   "label": "legitimate",
+   "group": "false-positive check",
+   "expected": [
+    "AUTH-01",
+    "AUTH-03",
+    "HDR-03"
+   ]
+  },
+  "dev/legit-html-report.eml": {
+   "label": "legitimate",
+   "group": "false-positive check",
+   "expected": [
+    "ATT-01"
+   ]
+  },
+  "dev/phish-display-name.eml": {
+   "label": "phishing",
+   "group": "sender mismatch",
+   "expected": [
+    "HDR-01"
+   ]
+  },
+  "dev/phish-spoofed-bank.eml": {
+   "label": "phishing",
+   "group": "authentication failure",
+   "expected": [
+    "AUTH-01",
+    "AUTH-02"
+   ]
+  },
+  "dev/phish-reply-to-spoofed.eml": {
+   "label": "phishing",
+   "group": "reply-to mismatch",
+   "expected": [
+    "AUTH-01",
+    "AUTH-02",
+    "HDR-02"
+   ]
+  },
+  "dev/phish-link-mismatch.eml": {
+   "label": "phishing",
+   "group": "link mismatch",
+   "expected": [
+    "URL-01"
+   ]
+  },
+  "dev/phish-ip-link.eml": {
+   "label": "phishing",
+   "group": "suspicious URL",
+   "expected": [
+    "URL-02"
+   ]
+  },
+  "dev/phish-userinfo-link.eml": {
+   "label": "phishing",
+   "group": "suspicious URL",
+   "expected": [
+    "URL-02"
+   ]
+  },
+  "dev/phish-punycode.eml": {
+   "label": "phishing",
+   "group": "suspicious URL",
+   "expected": [
+    "URL-03"
+   ]
+  },
+  "dev/phish-lookalike-sender.eml": {
+   "label": "phishing",
+   "group": "lookalike domain",
+   "expected": [
+    "URL-04"
+   ]
+  },
+  "dev/phish-shortener-display.eml": {
+   "label": "phishing",
+   "group": "multiple indicators",
+   "expected": [
+    "HDR-01",
+    "URL-05"
+   ]
+  },
+  "dev/phish-macro.eml": {
+   "label": "phishing",
+   "group": "attachment",
+   "expected": [
+    "ATT-01"
+   ]
+  },
+  "dev/phish-double-extension.eml": {
+   "label": "phishing",
+   "group": "attachment",
+   "expected": [
+    "ATT-01",
+    "ATT-02"
+   ]
+  },
+  "dev/phish-combined.eml": {
+   "label": "phishing",
+   "group": "multiple indicators",
+   "expected": [
+    "AUTH-01",
+    "AUTH-02",
+    "HDR-01",
+    "HDR-02",
+    "URL-01",
+    "URL-02"
+   ]
+  },
+  "dev/hard-plain-fraud.eml": {
+   "label": "phishing",
+   "group": "hard case",
+   "expected": []
+  },
+  "heldout/h-legit-colleague.eml": {
+   "label": "legitimate",
+   "group": "normal"
+  },
+  "heldout/h-legit-bank-statement.eml": {
+   "label": "legitimate",
+   "group": "normal"
+  },
+  "heldout/h-legit-two-pdfs.eml": {
+   "label": "legitimate",
+   "group": "normal"
+  },
+  "heldout/h-legit-click-tracking.eml": {
+   "label": "legitimate",
+   "group": "false-positive check"
+  },
+  "heldout/h-legit-short-link.eml": {
+   "label": "legitimate",
+   "group": "false-positive check"
+  },
+  "heldout/h-legit-intranet-ip.eml": {
+   "label": "legitimate",
+   "group": "false-positive check"
+  },
+  "heldout/h-legit-recruiter.eml": {
+   "label": "legitimate",
+   "group": "false-positive check"
+  },
+  "heldout/h-legit-subdomain.eml": {
+   "label": "legitimate",
+   "group": "normal"
+  },
+  "heldout/h-phish-spoof-shop.eml": {
+   "label": "phishing",
+   "group": "authentication failure"
+  },
+  "heldout/h-phish-plain-link.eml": {
+   "label": "phishing",
+   "group": "suspicious URL"
+  },
+  "heldout/h-phish-added-word.eml": {
+   "label": "phishing",
+   "group": "lookalike domain"
+  },
+  "heldout/h-phish-recipient-lookalike.eml": {
+   "label": "phishing",
+   "group": "lookalike domain"
+  },
+  "heldout/h-phish-mismatch-svg.eml": {
+   "label": "phishing",
+   "group": "attachment"
+  },
+  "heldout/h-phish-zip.eml": {
+   "label": "phishing",
+   "group": "attachment"
+  },
+  "heldout/h-phish-disguised.eml": {
+   "label": "phishing",
+   "group": "attachment"
+  },
+  "heldout/h-phish-reply-only.eml": {
+   "label": "phishing",
+   "group": "reply-to mismatch"
+  },
+  "heldout/h-phish-hosted-form.eml": {
+   "label": "phishing",
+   "group": "hard case"
+  },
+  "heldout/h-phish-display-link.eml": {
+   "label": "phishing",
+   "group": "multiple indicators"
+  }
+ }
+}

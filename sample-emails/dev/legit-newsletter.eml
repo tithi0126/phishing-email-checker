@@ -1,0 +1,33 @@
+Return-Path: <news@shop.test>
+Received: from mta.shop.test (mta.shop.test [192.0.2.30]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=shop.test;
+ i=@shop.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=LFdL1S9wBW4yVQ3a1DwTVlCjnjNg9FWFZuN6aQ0wK0I=;
+ b=RqxG7JjpFpONdAYDl3ZwC8Psui9roLp3PjFleUVB25DWCL0z1aQrP/yO0zurgnR+XJCW1
+ 5acvgXYheoZRXcnMjl1plN6aY0AJHh4BqbqqAAFmHoiTR9Qlt3w4FMTYbcSrDy+X6Mc9w+3
+ aL6xFa5C98EfHTkEEteo521g1+LyDc0VMps3JAiC0g0bwtVwzBl6vnstDm1mgdzzzhA3PDO
+ ZxRJzGKPy6/NMftnuCeJF6Ny4a+OElOMqvcrbisY2tgWNGS/g1uLifx3rNKx6psKpKOH4kX
+ 7mLKMeOzb7GNmn9E5WOLBvVmRzesgslhlBvTdYiLs8M4YpqI6/YxICZgnWLQ==
+From: news@shop.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <6563780715@shop.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3599184811952959956=="
+
+--===============3599184811952959956==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============3599184811952959956==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<p>Hello,</p><p><a href="https://click.shop.test/c?id=81">Read more</a></p>
+
+--===============3599184811952959956==--

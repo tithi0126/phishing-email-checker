@@ -1,0 +1,20 @@
+Return-Path: <director@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=evil.test;
+ i=@evil.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=U0x/oyZUPfO/fcMqWlamVNAxrPTHhge+RPR8zA0VS6Q=;
+ b=hoAFtbNcvs235BNX062jvT27bV7w3AfdEzbbzI+TLcMLeQdwbA1ZZFqKLw0qyw9ivT7pf
+ dhg4MLZg5E9rWcOMhUsjz9K/KFPbgczMSUxlyVkUCzZ987YecdfUl0RJRoLiSMFy/omxEzy
+ Mu1NFvpa46rgp7/6N1SBd4wl1ahSwIZ2c18fL6IRl+lR5SaadqZYI+7MZe6Hw+SrkNVdbtA
+ obTUokv4aB/ZDj3RI7gYMVgYQ9H9GpSQ+VSanROjKgUQUIaxnEpiAqtOY/tYn4pzMxCaXpy
+ 9ElhddMg9CtUEWsUOV94TM/aVnXyK8ANwt1El/MOnI+yInEURGbGWPeT2NfA==
+From: director@evil.test
+To: priya@kitelabs.test
+Subject: Are you at your desk?
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <9636124488@evil.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+I need gift cards bought today. Keep this between us.

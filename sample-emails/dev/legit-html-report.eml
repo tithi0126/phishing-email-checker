@@ -1,0 +1,33 @@
+Return-Path: <reports@acme.test>
+Received: from mta.acme.test (mta.acme.test [192.0.2.10]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=acme.test;
+ i=@acme.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=aH0ud43yh2KGCG1lreRPxZ9EHVIqr1PL0Q5bi/4SoMk=;
+ b=uMjUn9R5/0XYl0D52FsGwR/Iencd4hIYYBYiA0qp8dYymM3nNuXbI2r7CPylQzeDgbZO6
+ kWw0c4RGhhd0IZTg1wq/f8ylAw4Qs+4SX/Tf2msvlGl9hAxAMkdypiWwep5pr5mluPZ5hxp
+ C5+XVz7BZsjV/DOZavu7MmjGAROn0HQiBvt7ncNDL/0de68fVgy528ofz+ODzeipmTdumsI
+ jt2z5otUTu8U6sadyGaqDYZ2fYfRHwFidsHm3TeFP9E1wH3/RsaCG2Xw67fNCNivtNfYP8l
+ 23730FbuSHpIigVjZ+mH4x8SURESuSuSNvL9u+oaVpX2JV7x+dhJAplSjAkg==
+From: reports@acme.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <1075407513@acme.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7783227521334747109=="
+
+--===============7783227521334747109==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============7783227521334747109==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="summary.html"
+MIME-Version: 1.0
+
+PGgxPldlZWtseSBzdW1tYXJ5PC9oMT4=
+
+--===============7783227521334747109==--

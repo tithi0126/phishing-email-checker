@@ -1,0 +1,21 @@
+Return-Path: <support@helpdesk.test>
+Received: from mta.helpdesk.test (mta.helpdesk.test [192.0.2.40]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=helpdesk.test;
+ i=@helpdesk.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject
+ : date; bh=SVlt2hZhPIHQHXJliAF7QcicXCEMBaxjwfPxcxIytoE=;
+ b=Rfkj5Qurv+i+L1zMPEozsMPpKXfHIiaj+v0OYfVSASPq7q2o/ylUfWV24ahgS6fieAqon
+ S5pFaop0P+mXC5TyUkrdZazWzoEIbrswTjsOLJmAZuEl8rRxFh6odmRbFzggEjk13Yr2IBp
+ vKiYfmEqbFOlroFE0qP8745WEMtNKytzP+8dxBYYrYPFm5imsHtpfwfqAlak9+Lj0H/12M2
+ DIa0fL5OTxP2AntkiAONgqk5OTPU7YaiZM0oqGrbfMs5VA2nFDKgQ/FXfBlw+1HEnMboH7B
+ ih7GijSE/M8OL1w+B8nE7Y0gqxEBBzxGezuqgjSPaSJG8syZ8ACpoVq0DgdA==
+From: support@helpdesk.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <4254596485@helpdesk.test>
+Reply-To: ticket-42@tickets.test
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see below.

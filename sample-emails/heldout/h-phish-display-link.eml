@@ -1,0 +1,25 @@
+Return-Path: <no-reply@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+From: "Bank.test Security" <no-reply@evil.test>
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <2093184004@evil.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6449107077097409328=="
+
+--===============6449107077097409328==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============6449107077097409328==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<p>Hello,</p><p><a href="http://203.0.113.9/v">Verify identity</a></p>
+
+--===============6449107077097409328==--

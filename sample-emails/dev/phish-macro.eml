@@ -1,0 +1,33 @@
+Return-Path: <accounts@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=evil.test;
+ i=@evil.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject :
+ date; bh=F2kfnNbshO4iTDKoWPlUUzEiuJH063ve91/HaZ5mDDk=;
+ b=s89btGT5gUGmyLNGa4CBh4wdoVMaWSZnmLhTThbICFg7MPHLJzGCAFVbNjiFZDpvo0jIj
+ iLF0eL8WOoByr7VUVGMgi78OZdX9QIUU9FBrxT9F/jICnMaXrrF2i1fRkMwu+ICcjt2u7Qq
+ PdKAkPjtVgv7vFhvg4yfjtkTpW7Cgb+5J+SlAp5mKjioJWY6YU5r4C/NS1sA72KZT47FI10
+ u8eVQZpY67A23E6U6KzbVnplbrpBEcMXSKB+elbPue2E5vtjYwTsISQO02END6mhTdnh5BU
+ l/tXsbRGw9l41DRcMS+TynaLvzmeLhgaY6nMta9ekZHsx+wi0eSi2okMhKdw==
+From: accounts@evil.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <6135615559@evil.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5387547081195914906=="
+
+--===============5387547081195914906==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============5387547081195914906==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="statement.docm"
+MIME-Version: 1.0
+
+UEsgc3ludGhldGlj
+
+--===============5387547081195914906==--

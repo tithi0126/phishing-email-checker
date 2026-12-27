@@ -1,0 +1,25 @@
+Return-Path: <fax@evil.test>
+Received: from mta.evil.test (mta.evil.test [203.0.113.9]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+From: fax@evil.test
+To: priya@kitelabs.test
+Subject: Hello
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <7864853774@evil.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4853803493861891838=="
+
+--===============4853803493861891838==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see below.
+
+--===============4853803493861891838==
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="fax.svg"
+MIME-Version: 1.0
+
+PHN2Zy8+
+
+--===============4853803493861891838==--

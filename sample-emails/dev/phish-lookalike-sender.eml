@@ -1,0 +1,20 @@
+Return-Path: <security@kite1abs.test>
+Received: from mta.kite1abs.test (mta.kite1abs.test [203.0.113.10]) by mx.kitelabs.test with ESMTPS; Mon, 07 Dec 2026 09:00:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=kite1abs.test;
+ i=@kite1abs.test; q=dns/txt; s=s1; t=1798371502; h=from : to : subject
+ : date; bh=H1tXta0D3xYCiFiqqKhOqy9vKcuxvPnHWNj0BPmRFDc=;
+ b=oz2tutTsPJ0UKcaXhXAuYTwKH5rguCu6LYK9Yc2S2Eqj86ApR3FI/Rc9UqIEv6Ebi/5Mi
+ jeVm5zq19cq/nDt4ynrlgkYUa81iLzNkM35fPHKEnLC6mhYaidkD7Jj4tJZ8puampa8ulta
+ Mob6SVVtePN9VUWfTpyS3kVsRQzfcxKO6EMmMbsVRlnDIzyT540V7KoHuP5gs0lXdPi8+RL
+ C7xUYGuygeuhu3iFlSPymog19n1iKu95OqxrrNmbyWhJgF2Ps5or1AdNi3Nbg2QtZkR+GTW
+ +W81mRpJQBSVGNaZRT0L8wOP9qmiB0uywrYB6P4kGS+KB9Wr6tzFf2fRIF7Q==
+From: security@kite1abs.test
+To: priya@kitelabs.test
+Subject: Password expiry
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <2410811866@kite1abs.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Visit https://kite1abs.test/renew
